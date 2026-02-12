@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CGPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+
+</head>
+<body>
+    <div class="container">
+        <div class="title">
+            <h1>GPA Calculator</h1>
+        </div>
+        <div class="inputFields">
+            <input type="number" placeholder="Number of Subjects" id="subjects" required><br><br>
+            <input type="number" placeholder="Enter QP" id="qp" required><br><br>
+            <input type="number" placeholder="Enter Credit Hours" id="ch" required><br><br>
+            <button id="submit" onclick="calculate()">Calculate CGPA</button>
+        </div>
+        <div class="result">
+            <p id="output"></p>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+</body>
+</html>
