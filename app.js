@@ -21,20 +21,20 @@ function calculate(){
             }
     else{
     try{
-        //  if(subjects.value>7){
-        //         Toastify({
-        //         text: "Invalid Subjects",
-        //         duration: 2000,
-        //         newWindow: true,
-        //         gravity: "top",
-        //         position: "center", 
-        //         style: {
-        //             background: "linear-gradient(to right, #eb0808ff, #e30b0bff)",
-        //         },
-        //         // onClick: function () { } // Callback after click
-        //     }).showToast();
-        //     }
-            if(qp.value>subjects.value*12){
+         if(subjects.value>20  || subjects.value<=0){
+                Toastify({
+                text: "Invalid Subjects",
+                duration: 2000,
+                newWindow: true,
+                gravity: "top",
+                position: "center", 
+                style: {
+                    background: "linear-gradient(to right, #eb0808ff, #e30b0bff)",
+                },
+                // onClick: function () { } // Callback after click
+            }).showToast();
+            }
+            else if(qp.value>subjects.value*12 || qp.value<=0){
                 Toastify({
                 text: "Invalid Quality Points",
                 duration: 2000,
